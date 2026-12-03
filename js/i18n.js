@@ -30,6 +30,11 @@ const I18N = {
     "foot.3": "Make It Clear, Make It Work.",
     "foot.rights": "Hak cipta dilindungi.",
     "org.title": "Pengalaman Organisasi",
+    "form.name": "Nama",
+    "form.email": "Email",
+    "form.msg": "Pesan",
+    "form.send": "Kirim pesan",
+    "form.or": "Atau kirim lewat email:",
   },
   en: {
     "nav.work": "Project",
@@ -61,6 +66,11 @@ const I18N = {
     "foot.3": "Let’s collaborate.",
     "foot.rights": "All rights reserved.",
     "org.title": "Organizational Experience",
+    "form.name": "Name",
+    "form.email": "Email",
+    "form.msg": "Message",
+    "form.send": "Send message",
+    "form.or": "Or email me directly:",
   },
 };
 

@@ -175,7 +175,8 @@ const svcPhotos = [
       en: "Delivery recap, 1–31 August 2026: 4,497 orders delivered, 92.53% success rate",
     },
   ],
-  [ {
+  [
+    {
       src: "img/dprd2.jpg",
       cap: "Penyusunan Notulensi rapat badan anggaran DPRD Jawa Barat",
       en: "Preparation of Meeting Minutes for the West Java Provincial DPRD Budget Committee",
@@ -184,7 +185,7 @@ const svcPhotos = [
       src: "img/dprd3.jpg",
       cap: "Mengikuti Rapat Komisi bersama Komisi III",
       en: "Attending a Meeting of Commission III of the West Java Provincial DPRD",
-    }
+    },
   ],
   [],
 ];
@@ -525,3 +526,49 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowLeft") lbShow(lbI - 1);
   if (e.key === "ArrowRight") lbShow(lbI + 1);
 });
+
+// ===== FORM KONTAK =====
+const cf = document.getElementById("contact-form");
+if (cf) {
+  const st = document.getElementById("cf-status"),
+    btn = document.getElementById("cf-btn");
+  const msg = {
+    id: {
+      sending: "Mengirim…",
+      ok: "Terima kasih! Pesanmu sudah terkirim.",
+      fail: "Gagal mengirim. Coba lagi atau kirim lewat email di bawah.",
+    },
+    en: {
+      sending: "Sending…",
+      ok: "Thank you! Your message has been sent.",
+      fail: "Couldn’t send. Please try again or use the email link below.",
+    },
+  };
+  const show = (k, good) => {
+    st.textContent = msg[LANG][k];
+    st.className = "text-sm " + (good ? "text-sand" : "text-red-300");
+  };
+  cf.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    btn.disabled = true;
+    show("sending", true);
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(Object.fromEntries(new FormData(cf))),
+      });
+      const data = await res.json();
+      if (data.success) {
+        cf.reset();
+        show("ok", true);
+      } else show("fail", false);
+    } catch {
+      show("fail", false);
+    }
+    btn.disabled = false;
+  });
+}

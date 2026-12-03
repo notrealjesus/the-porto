@@ -11,9 +11,9 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    
+
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="dist/tailwind.css" />  
+    <link rel="stylesheet" href="dist/tailwind.css" />
   </head>
   <body>
     <div id="cur">View Case Study ↗</div>
@@ -27,7 +27,7 @@
         class="max-w-[1400px] mx-auto px-5 md:px-10 h-16 flex items-center justify-between text-sm"
       >
         <a href="#top" class="font-bold tracking-tight text-base"
-          >Aditya Bagas Pangestu<span class="text-terra">.</span></a
+          >Aditya Bagas Pangestu<span class="text-espresso">.</span></a
         >
         <div class="hidden lg:flex items-center gap-2 text-mute">
           <span class="dot w-2 h-2 rounded-full bg-green-500"></span
@@ -318,23 +318,103 @@
             ></span
           >
         </h2>
+        <form id="contact-form" class="mt-12 max-w-xl space-y-6">
+          <input
+            type="hidden"
+            name="access_key"
+            value="TEMPEL_ACCESS_KEY_DI_SINI"
+          />
+          <input
+            type="hidden"
+            name="subject"
+            value="Pesan baru dari portofolio"
+          />
+          <input type="hidden" name="from_name" value="Portofolio Aditya" />
+          <input
+            type="checkbox"
+            name="botcheck"
+            style="display: none"
+            tabindex="-1"
+            autocomplete="off"
+          />
+
+          <label class="block">
+            <span class="text-sm text-white/60" data-i18n="form.name"
+              >Nama</span
+            >
+            <input
+              type="text"
+              name="name"
+              required
+              autocomplete="name"
+              class="mt-1 w-full bg-transparent border-b border-white/30 py-3 text-lg text-paper outline-none focus:border-sand transition-colors"
+            />
+          </label>
+          <label class="block">
+            <span class="text-sm text-white/60" data-i18n="form.email"
+              >Email</span
+            >
+            <input
+              type="email"
+              name="email"
+              required
+              autocomplete="email"
+              class="mt-1 w-full bg-transparent border-b border-white/30 py-3 text-lg text-paper outline-none focus:border-sand transition-colors"
+            />
+          </label>
+          <label class="block">
+            <span class="text-sm text-white/60" data-i18n="form.msg"
+              >Pesan</span
+            >
+            <textarea
+              name="message"
+              rows="4"
+              required
+              class="mt-1 w-full bg-transparent border-b border-white/30 py-3 text-lg text-paper outline-none focus:border-sand transition-colors resize-none"
+            ></textarea>
+          </label>
+
+          <div class="flex items-center gap-4 flex-wrap">
+            <button
+              type="submit"
+              id="cf-btn"
+              class="inline-flex items-center gap-3 bg-paper text-ink rounded-full px-9 py-5 font-semibold hover:bg-terra hover:text-paper transition-colors duration-500 disabled:opacity-60"
+            >
+              <span data-i18n="form.send">Kirim pesan</span> →
+            </button>
+            <span
+              id="cf-status"
+              role="status"
+              aria-live="polite"
+              class="text-sm"
+            ></span>
+          </div>
+        </form>
+
         <a
           href="mailto:pangestu.bagasadityaa@gmail.com"
-          class="magnetic mt-12 inline-flex items-center gap-3 bg-paper text-ink rounded-full px-9 py-5 font-semibold hover:bg-terra hover:text-paper transition-colors duration-500"
-          >pangestu.bagasadityaa@gmail.com →</a
+          class="mt-6 inline-block text-sm text-white/60 hover:text-sand underline underline-offset-4 break-all"
         >
+          <span data-i18n="form.or">Atau kirim lewat email:</span>
+          pangestu.bagasadityaa@gmail.com
+        </a>
         <div
           class="mt-24 pt-6 border-t border-white/15 flex flex-col md:flex-row gap-4 justify-between text-sm text-white/60"
         >
           <div class="flex gap-6 flex-wrap text-paper">
-            <a class="hover:text-sand transition" href="https://www.linkedin.com/in/adityabagasp/" target="_blank">LinkedIn</a
-            ><a class="hover:text-sand transition" href="https://instagram.com/bagassadityaa_" target="_blank">Instagram</a
+            <a
+              class="hover:text-sand transition"
+              href="https://www.linkedin.com/in/adityabagasp/"
+              target="_blank"
+              >LinkedIn</a
+            ><a
+              class="hover:text-sand transition"
+              href="https://instagram.com/bagassadityaa_"
+              target="_blank"
+              >Instagram</a
             >
           </div>
-          <span
-            >© <span id="yr"></span> Aditya Bagas Pangestu
-            </span
-          >
+          <span>© <span id="yr"></span> Aditya Bagas Pangestu </span>
         </div>
       </div>
     </footer>

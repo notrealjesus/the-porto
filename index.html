@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Aditya Bagas Pangestu — Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dist/tailwind.css" />  
+  </head>
+  <body>
+    <div id="cur">View Case Study ↗</div>
+
+    <!-- NAV -->
+    <header
+      class="fixed top-0 inset-x-0 z-50 bg-paper/80 backdrop-blur"
+      style="padding-top: env(safe-area-inset-top, 0px)"
+    >
+      <nav
+        class="max-w-[1400px] mx-auto px-5 md:px-10 h-16 flex items-center justify-between text-sm"
+      >
+        <a href="#top" class="font-bold tracking-tight text-base"
+          >Aditya Bagas Pangestu<span class="text-terra">.</span></a
+        >
+        <div class="hidden lg:flex items-center gap-2 text-mute">
+          <span class="dot w-2 h-2 rounded-full bg-green-500"></span
+          ><span data-i18n="nav.avail">Available for work</span>
+        </div>
+        <div class="hidden md:flex gap-8 font-medium">
+          <a
+            href="#about"
+            class="hover:text-terra transition"
+            data-i18n="nav.about"
+            >About</a
+          >
+          <a
+            href="#work"
+            class="hover:text-terra transition"
+            data-i18n="nav.work"
+            >Proyek</a
+          >
+          <a
+            href="#services"
+            class="hover:text-terra transition"
+            data-i18n="nav.experience"
+            >Experience</a
+          >
+        </div>
+        <div class="flex items-center gap-2">
+          <a href="#contact" class="btn magnetic px-5 py-2.5 font-medium"
+            ><span data-i18n="nav.cta">Get in touch</span></a
+          >
+          <div id="lang" class="relative">
+            <button
+              id="lang-btn"
+              type="button"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-label="Language"
+              class="flex items-center gap-1.5 rounded-full border border-ink/15 px-3.5 py-2.5 font-semibold hover:bg-sand/40 transition"
+            >
+              <span id="lang-cur">ID</span
+              ><svg
+                class="lang-chev"
+                width="10"
+                height="10"
+                viewBox="0 0 10 10"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M1.5 3.5 5 7l3.5-3.5" />
+              </svg>
+            </button>
+            <ul
+              id="lang-menu"
+              role="listbox"
+              class="lang-menu absolute right-0 mt-2 w-44 rounded-xl bg-paper border border-[#E5E5E5] shadow-xl p-1.5"
+            >
+              <li>
+                <button
+                  type="button"
+                  role="option"
+                  data-lang="id"
+                  class="lang-opt"
+                >
+                  <b>ID</b><span>Indonesia</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  role="option"
+                  data-lang="en"
+                  class="lang-opt"
+                >
+                  <b>EN</b><span>English</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="h-px bg-[#E5E5E5]"></div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section
+        class="max-w-[1400px] mx-auto px-5 md:px-10 pt-36 md:pt-48 pb-20"
+      >
+        <p
+          class="fade in text-sm text-mute mb-6 font-medium uppercase tracking-widest"
+          style="--d: 0.1s"
+        >
+          Politics · Administration . Logistic & Operations
+        </p>
+        <h1 class="display text-[clamp(3.2rem,11.5vw,11rem)]">
+          <span class="rv"><span style="--d: 0.1s">Hello, I’m</span></span>
+          <span class="rv"
+            ><span style="--d: 0.2s"
+              >Aditya Bagas Pangestu<span class="text-espresso">.</span></span
+            ></span
+          >
+        </h1>
+        <div class="mt-12 grid md:grid-cols-12 gap-8 items-end">
+          <p
+            class="fade md:col-span-5 text-lg md:text-xl text-mute leading-snug"
+            style="--d: 0.5s"
+          >
+            Lulusan ilmu politik yang mempunyai fokus pada hal administrasi,
+            logistik operasional, dan pengembangan teknologi.
+          </p>
+          <div
+            class="fade md:col-span-7 md:justify-self-end flex gap-3 flex-wrap"
+            style="--d: 0.6s"
+          >
+            <a href="#about" class="btn magnetic px-8 py-4 font-semibold"
+              ><span>Tentang Saya</span></a
+            >
+            <a
+              href="#work"
+              class="magnetic px-8 py-4 font-semibold rounded-full border-2 border-ink hover:bg-sand/40 transition"
+              >Proyek Saya</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- HERO -->
+      <section class="max-w-[1400px] mx-auto px-5 md:px-10 pt-28 md:pt-32">
+        <div
+          class="relative flex flex-col md:block md:h-[min(46rem,calc(100svh-8rem))] md:border-b md:border-[#E5E5E5]"
+        >
+          <div
+            class="relative z-10 mt-4 md:mt-0 h-[22rem] md:h-auto md:absolute md:inset-x-0 md:bottom-0 md:top-[18%] flex justify-center items-end pointer-events-none"
+          >
+            <div class="fade relative h-full aspect-[3/4]" style="--d: 0.5s">
+              <div
+                class="absolute inset-0 rounded-t-[50%] flex items-end justify-center pb-6 px-6 text-xs text-mute text-center"
+              >
+                foto-profil.png<br />(PNG transparan)
+              </div>
+
+              <img
+                src="img/bagasa.png"
+                alt="Foto profil Aditya Bagas Pangestu"
+                class="absolute inset-0 w-full h-full object-contain object-bottom pointer-events-auto origin-bottom transition-transform duration-700 ease-out hover:scale-105"
+                onload="this.previousElementSibling.remove()"
+              />
+            </div>
+          </div>
+          <!-- Info kiri bawah -->
+          <div
+            class="relative z-20 mt-8 md:mt-0 md:absolute md:left-0 md:bottom-12 max-w-xs pb-10 md:pb-0"
+          >
+            <p class="rv text-2xl font-semibold tracking-tight">
+              <span style="--d: 0.4s" data-i18n="hero.role"
+                >Political Science &amp; Web Builder</span
+              >
+            </p>
+            <p
+              class="fade mt-3 text-mute leading-snug"
+              data-i18n="hero.desc"
+              style="--d: 0.5s"
+            >
+              Lulusan Ilmu Politik yang membangun website, konten, dan alur
+              kerja yang jelas, rapi, dan bisa dipercaya.
+            </p>
+            <a
+              href="#contact"
+              class="fade btn magnetic mt-6 px-6 py-3.5 font-semibold text-sm"
+              style="--d: 0.6s"
+              ><span data-i18n="hero.cta">Let’s collaborate ↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <div class="bg-espresso">
+        <section id="about" class="border-t border-[#E5E5E5]">
+          <div
+            class="max-w-[1400px] mx-auto px-5 md:px-10 py-24 grid md:grid-cols-12 gap-10"
+          >
+            <h2
+              class="display text-[clamp(2.5rem,7vw,6rem)] md:col-span-6 text-paper"
+            >
+              <span class="rv"><span data-i18n="about.1">Think</span></span
+              ><span class="rv"
+                ><span style="--d: 0.1s" data-i18n="about.2"></span></span
+              ><span class="rv text-terra"
+                ><span style="--d: 0.2s" data-i18n="about.3"
+                  >strategist.</span
+                ></span
+              >
+            </h2>
+            <div
+              class="md:col-span-5 md:col-start-8 space-y-6 text-lg text-paper leading-relaxed fade"
+            >
+              <p data-i18n="about.p1">
+                Lulusan sarjana ilmu politik dan Fresh Graduate yang mempunyai
+                pengalaman kerja lebih dari 2 tahun pada bidang administrasi,
+                serta berpengalaman lebih dari 4 tahun di bidang operasional dan
+                logistik.
+              </p>
+              <p data-i18n="about.p2">
+                Pendekatan itu saya bawa ke web dan konten digital: struktur
+                dulu, bahasa yang jelas, lalu visual yang tenang. Saya teliti
+                pada detail, dari memeriksa typo laporan hingga memastikan
+                dokumen sampai ke tangan yang benar.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-2 text-sm text-ink">
+                <span
+                  class="px-4 py-2 rounded-full bg-sand/50"
+                  data-i18n="tag.1"
+                  >Web</span
+                ><span
+                  class="px-4 py-2 rounded-full bg-sand/50"
+                  data-i18n="tag.2"
+                  >Content</span
+                ><span
+                  class="px-4 py-2 rounded-full bg-sand/50"
+                  data-i18n="tag.3"
+                  >Podcast</span
+                ><span
+                  class="px-4 py-2 rounded-full bg-sand/50"
+                  data-i18n="tag.4"
+                  >Coordination</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- WORK -->
+      <section id="work" class="bg-sand">
+        <div class="max-w-[1400px] mx-auto px-5 md:px-10 py-24">
+          <div class="flex items-end justify-between mb-14">
+            <h2 class="display text-[clamp(2.5rem,7vw,6rem)]">
+              <span class="rv"
+                ><span data-i18n="work.title">My Project</span></span
+              >
+            </h2>
+            <span id="work-count" class="text-mute text-sm hidden md:block"
+              >(04)</span
+            >
+          </div>
+          <div class="grid md:grid-cols-12 gap-x-8 gap-y-20" id="cards"></div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="max-w-[1400px] mx-auto px-5 md:px-10 py-24">
+        <h2 class="display text-[clamp(2.5rem,7vw,6rem)] mb-14">
+          <span class="rv"
+            ><span data-i18n="svc.title">Pengalaman Bekerja</span></span
+          >
+        </h2>
+        <div class="border-t border-ink" id="svc"></div>
+      </section>
+
+      <!-- ORGANIZATION -->
+      <section
+        id="organization"
+        class="max-w-[1400px] mx-auto px-5 md:px-10 py-24"
+      >
+        <h2 class="display text-[clamp(2.5rem,7vw,6rem)] mb-14">
+          <span class="rv"
+            ><span data-i18n="org.title">Pengalaman Organisasi</span></span
+          >
+        </h2>
+        <div class="border-t border-ink" id="org"></div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-ink text-paper">
+      <div class="max-w-[1400px] mx-auto px-5 md:px-10 pt-24 pb-10">
+        <h2 class="display text-[clamp(2.6rem,8.5vw,8rem)]">
+          <span class="rv"
+            ><span data-i18n="foot.1">Got a vision you</span></span
+          ><span class="rv"
+            ><span style="--d: 0.1s" data-i18n="foot.2"
+              >want to bring to life?</span
+            ></span
+          ><span class="rv text-sand text-[45px] tracking-normal italic mt-5"
+            ><span style="--d: 0.2s" data-i18n="foot.3"
+              >Let’s collaborate.</span
+            ></span
+          >
+        </h2>
+        <a
+          href="mailto:pangestu.bagasadityaa@gmail.com"
+          class="magnetic mt-12 inline-flex items-center gap-3 bg-paper text-ink rounded-full px-9 py-5 font-semibold hover:bg-terra hover:text-paper transition-colors duration-500"
+          >pangestu.bagasadityaa@gmail.com →</a
+        >
+        <div
+          class="mt-24 pt-6 border-t border-white/15 flex flex-col md:flex-row gap-4 justify-between text-sm text-white/60"
+        >
+          <div class="flex gap-6 flex-wrap text-paper">
+            <a class="hover:text-sand transition" href="https://www.linkedin.com/in/adityabagasp/" target="_blank">LinkedIn</a
+            ><a class="hover:text-sand transition" href="https://instagram.com/bagassadityaa_" target="_blank">Instagram</a
+            >
+          </div>
+          <span
+            >© <span id="yr"></span> Aditya Bagas Pangestu
+            </span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

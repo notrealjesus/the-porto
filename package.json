@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "scripts": {
+   "dev": "tailwindcss -i ./src/input.css -o ./dist/tailwind.css --watch",
+  "build": "tailwindcss -i ./src/input.css -o ./dist/tailwind.css --minify"
+} 
+  }
+  

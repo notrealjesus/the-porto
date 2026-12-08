@@ -8,6 +8,8 @@ const I18N = {
     "nav.cta": "Hubungi saya",
     "nav.avail": "Tersedia untuk bekerja",
     "hero.role": "Ilmu Politik & Web Builder",
+    "nav.btn1" : "Tentang Saya",
+    "nav.btn2" : "Proyek Saya",
     "hero.desc":
       "Lulusan ilmu politik yang mempunyai fokus pada hal administrasi, logistik operasional, dan pengembangan teknologi.",
     "hero.cta": "Ayo berkolaborasi ↗",
@@ -44,6 +46,8 @@ const I18N = {
     "nav.cta": "Get in touch",
     "nav.avail": "Available for work",
     "hero.role": "Political Science & Web Builder",
+    "nav.btn1" : "About Me",
+    "nav.btn2" : "My Project",
     "hero.desc":
       "Political Science graduate building websites, content, and workflows that are clear, tidy, and dependable.",
     "hero.cta": "Let’s collaborate ↗",
